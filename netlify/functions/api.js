@@ -7,8 +7,8 @@
  * 与 Edge Function 的区别：
  * - Netlify Functions 在返回前会缓冲完整响应，因此 stream=true 的请求
  *   会被 core.js 收集整段 SSE 后一次性返回（语义不变，非实时推送）。
- * - 超时时间在 netlify.toml 中配置：同步函数上限 Pro/Enterprise 26s、
- *   免费 Hobby 10s。
+ * - 超时时间由 Netlify 计划上限决定（Pro/Enterprise 26s、
+ *   免费 Hobby 10s）。
  * - 无法运行 Chromium/yt-dlp，token 走简化获取方式。
  */
 
